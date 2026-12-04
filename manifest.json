@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Google Cookie Exporter",
+  "version": "1.0.0",
+  "description": "自动识别当前登录的 Google 账号，导出 accounts / one / play / payments 范围 cookies 为 <email>_cookies.json",
+  "permissions": [
+    "cookies",
+    "downloads",
+    "storage",
+    "webRequest"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://accounts.google.com/*",
+    "https://one.google.com/*",
+    "https://play.google.com/*",
+    "https://payments.google.com/*",
+    "https://google.com/*",
+    "https://*.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "G-Cookie Exporter",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

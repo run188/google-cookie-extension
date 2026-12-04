@@ -1,34 +1,33 @@
 # Google Cookie Exporter
 
-这是一个 Chrome 扩展压缩包及其简体中文使用说明。扩展用于读取当前 Chrome 配置文件中的 Google 登录 Cookie，并将其导出为 JSON，供本人授权的本地工具使用。
+这是一个 Chrome 扩展及其简体中文使用说明。扩展用于读取当前 Chrome 配置文件中的 Google 登录 Cookie，并将其导出为 JSON，供本人授权的本地工具使用。
 
-> **安全提示**：Cookie 文件等同于登录凭证。只在自己的账号和设备上使用。不要把导出的 JSON 发给他人、提交到 GitHub、上传到网盘或粘贴到聊天中。本仓库只放扩展程序压缩包和本说明，不应存放任何导出的 Cookie 文件。
+> **安全提示**：Cookie 文件等同于登录凭证。只在自己的账号和设备上使用。不要把导出的 JSON 发给他人、提交到 GitHub、上传到网盘或粘贴到聊天中。本仓库只放扩展程序文件和使用说明，不应存放任何导出的 Cookie 文件。
 
 ## 下载
 
 仓库是公开的，**下载不需要注册 GitHub 账号**，也不用会命令行。点下面的链接即可下载：
 
-[**点这里下载 google-cookie-extension.zip**](https://github.com/run188/google-cookie-extension/raw/refs/heads/main/google-cookie-extension.zip)
+[**点这里下载 google-cookie-extension-main.zip**](https://github.com/run188/google-cookie-extension/archive/refs/heads/main.zip)
 
-点开后浏览器会直接开始下载，文件默认存到「下载」文件夹。如果点开后看到的是满屏文字而不是开始下载，就在链接上点右键，选择「链接另存为」或「下载文件」。
+也可以点页面上的绿色 `Code` 按钮，选「Download ZIP」，下载的是同一个文件。
 
-> **请不要点绿色 `Code` 按钮里的「Download ZIP」。** 那个按钮下载的是整个仓库的快照，解压后里面还套着一层 `google-cookie-extension.zip`，需要再解压一次。很多人会在这里误以为文件损坏或者装错了东西。
+压缩包**只需解压一次**。解压后会得到一个名为 `google-cookie-extension-main` 的文件夹，里面能直接看到 `manifest.json`、`popup.html`、`background.js` 和三个图标，不需要再解压任何东西。
+
+如果点开链接看到的是满屏文字而不是开始下载，就在链接上点右键，选择「链接另存为」或「下载文件」。
 
 ### 下载之后
 
-下载得到的是一个压缩包（约 19 KB，正常几秒就下完）。解压它，会得到一个文件夹，里面应该能**直接**看到 `manifest.json`、`popup.html`、`background.js` 这些文件。如果解压出来的是另一个压缩包，说明你下的是上面提到的仓库快照，再解压一次即可。
-
-整理好之后，继续看下面的「安装」。
+进入解压出的 `google-cookie-extension-main` 文件夹，确认里面能直接看到 `manifest.json`，然后继续看下面的「安装」。
 
 如果仓库页面打不开、或者下载到一半中断，通常是网络问题，换一个网络环境重试即可。
 
 ## 安装
 
-1. 确认已按上面的「下载」解压好压缩包，文件夹里能直接看到 `manifest.json`。
-2. 在 Chrome 地址栏打开 `chrome://extensions`。
-3. 开启右上角的“开发者模式”。
-4. 点击“加载已解压的扩展程序”，选择刚才解压出来的那个文件夹。
-5. 确认扩展出现在列表中，再从工具栏打开它。
+1. 在 Chrome 地址栏打开 `chrome://extensions`。
+2. 开启右上角的「开发者模式」。
+3. 点击「加载已解压的扩展程序」，选择刚才解压出的 `google-cookie-extension-main` 文件夹。
+4. 确认扩展出现在列表中，再从工具栏打开它。
 
 扩展申请了读取 Cookie、监听 Google 网络请求、使用本地扩展存储和下载文件等权限。安装前请确认代码来源可信。建议使用单独的 Chrome 配置文件和自己的测试账号。
 
@@ -44,7 +43,7 @@
 
 ## 导出文件格式
 
-此压缩包的代码会导出一个 JSON 对象，其中包含 `email`、`authuser`、`exported_at` 和 `cookies` 字段，Cookie 数组位于 `cookies` 字段中。接入工具前请核对其所需格式。
+此扩展会导出一个 JSON 对象，其中包含 `email`、`authuser`、`exported_at` 和 `cookies` 字段，Cookie 数组位于 `cookies` 字段中。接入工具前请核对其所需格式。
 
 ## 移除扩展
 
