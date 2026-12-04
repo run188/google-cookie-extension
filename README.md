@@ -4,22 +4,38 @@
 
 > **安全提示**：Cookie 文件等同于登录凭证。只在自己的账号和设备上使用。不要把导出的 JSON 发给他人、提交到 GitHub、上传到网盘或粘贴到聊天中。本仓库只放扩展程序压缩包和本说明，不应存放任何导出的 Cookie 文件。
 
-## 从 GitHub 下载
+## 下载
 
-这个仓库目前是私有仓库，只有仓库所有者和已获准的协作者登录后才能查看和下载。如果对方打不开仓库页面，需要先获得仓库访问权限。
+仓库是公开的，**下载不需要注册 GitHub 账号**，也不用会命令行。下面两种方法任选一种。
 
-最简单的方式是点击下面的链接直接下载扩展压缩包。
+### 方法一：直接点链接（最简单）
 
-[点击下载 google-cookie-extension.zip](https://github.com/run188/google-cookie-extension/raw/refs/heads/main/google-cookie-extension.zip)
+[**点这里下载 google-cookie-extension.zip**](https://github.com/run188/google-cookie-extension/raw/refs/heads/main/google-cookie-extension.zip)
 
-也可以在仓库文件列表中点击 `google-cookie-extension.zip`，再点击文件页面上的下载按钮。绿色“Code”菜单里的“Download ZIP”下载的是整个仓库快照，解压后还要再解压里面的 `google-cookie-extension.zip`。
+点开后浏览器会直接开始下载，文件默认存到「下载」文件夹。如果点开后看到的是满屏文字而不是开始下载，就在链接上点右键，选择「链接另存为」或「下载文件」。
+
+### 方法二：在仓库页面里手动下载
+
+1. 打开仓库首页，在文件列表里点击 `google-cookie-extension.zip` 这一行。
+2. 打开的预览页面右上角有一个**下载图标**（一个向下的箭头），旁边写着 `Download raw file`，点它。
+3. 浏览器随即开始下载。
+
+> **请不要点绿色 `Code` 按钮里的「Download ZIP」。** 那个按钮下载的是整个仓库的快照，解压后里面还套着一层 `google-cookie-extension.zip`，需要再解压一次。很多人会在这里误以为文件损坏或者装错了东西。
+
+### 下载之后
+
+下载得到的是一个压缩包（约 19 KB，正常几秒就下完）。解压它，会得到一个文件夹，里面应该能**直接**看到 `manifest.json`、`popup.html`、`background.js` 这些文件。如果解压出来的是另一个压缩包，说明你下的是上面提到的仓库快照，再解压一次即可。
+
+整理好之后，继续看下面的「安装」。
+
+如果仓库页面打不开、或者下载到一半中断，通常是网络问题，换一个网络环境重试即可。
 
 ## 安装
 
-1. 下载 `google-cookie-extension.zip` 并解压。
+1. 确认已按上面的「下载」解压好压缩包，文件夹里能直接看到 `manifest.json`。
 2. 在 Chrome 地址栏打开 `chrome://extensions`。
 3. 开启右上角的“开发者模式”。
-4. 点击“加载已解压的扩展程序”，选择刚解压后包含 `manifest.json` 的文件夹。
+4. 点击“加载已解压的扩展程序”，选择刚才解压出来的那个文件夹。
 5. 确认扩展出现在列表中，再从工具栏打开它。
 
 扩展申请了读取 Cookie、监听 Google 网络请求、使用本地扩展存储和下载文件等权限。安装前请确认代码来源可信。建议使用单独的 Chrome 配置文件和自己的测试账号。
