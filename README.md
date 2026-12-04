@@ -4,6 +4,16 @@
 
 > **安全提示**：Cookie 文件等同于登录凭证。只在自己的账号和设备上使用。不要把导出的 JSON 发给他人、提交到 GitHub、上传到网盘或粘贴到聊天中。本仓库只放扩展程序压缩包和本说明，不应存放任何导出的 Cookie 文件。
 
+## 从 GitHub 下载
+
+这个仓库目前是私有仓库，只有仓库所有者和已获准的协作者登录后才能查看和下载。如果对方打不开仓库页面，需要先获得仓库访问权限。
+
+最简单的方式是点击下面的链接直接下载扩展压缩包。
+
+[点击下载 google-cookie-extension.zip](https://github.com/run188/google-cookie-extension/raw/refs/heads/main/google-cookie-extension.zip)
+
+也可以在仓库文件列表中点击 `google-cookie-extension.zip`，再点击文件页面上的下载按钮。绿色“Code”菜单里的“Download ZIP”下载的是整个仓库快照，解压后还要再解压里面的 `google-cookie-extension.zip`。
+
 ## 安装
 
 1. 下载 `google-cookie-extension.zip` 并解压。
