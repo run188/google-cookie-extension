@@ -6,19 +6,11 @@
 
 ## 下载
 
-仓库是公开的，**下载不需要注册 GitHub 账号**，也不用会命令行。下面两种方法任选一种。
-
-### 方法一：直接点链接（最简单）
+仓库是公开的，**下载不需要注册 GitHub 账号**，也不用会命令行。点下面的链接即可下载：
 
 [**点这里下载 google-cookie-extension.zip**](https://github.com/run188/google-cookie-extension/raw/refs/heads/main/google-cookie-extension.zip)
 
 点开后浏览器会直接开始下载，文件默认存到「下载」文件夹。如果点开后看到的是满屏文字而不是开始下载，就在链接上点右键，选择「链接另存为」或「下载文件」。
-
-### 方法二：在仓库页面里手动下载
-
-1. 打开仓库首页，在文件列表里点击 `google-cookie-extension.zip` 这一行。
-2. 打开的预览页面右上角有一个**下载图标**（一个向下的箭头），旁边写着 `Download raw file`，点它。
-3. 浏览器随即开始下载。
 
 > **请不要点绿色 `Code` 按钮里的「Download ZIP」。** 那个按钮下载的是整个仓库的快照，解压后里面还套着一层 `google-cookie-extension.zip`，需要再解压一次。很多人会在这里误以为文件损坏或者装错了东西。
 
